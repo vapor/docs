@@ -17,6 +17,11 @@ let v5_0 = DocVersion(
         Page("SwiftPM", "getting-started/swiftpm.md")
         Page("Xcode", "getting-started/xcode.md")
     }
+    Section("Leaf") {
+        Page("Getting Started", "leaf/getting-started.md")
+        Page("Overview", "leaf/overview.md")
+        Page("Custom Tags", "leaf/custom-tags.md")
+    }
     Section("Contributing") {
         Page("Contributing Guide", "contributing/contributing-guide.md")
     }
