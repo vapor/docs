@@ -46,7 +46,7 @@ Resources:
           CustomOriginConfig:
             OriginProtocolPolicy: 'http-only'
         Enabled: true
-        HttpVersion: 'http2'
+        HttpVersion: 'http2and3'
         Aliases:
         - !Ref 'DomainName'
         CustomErrorResponses:
@@ -69,6 +69,7 @@ Resources:
         PriceClass: PriceClass_All
         ViewerCertificate:
           AcmCertificateArn: !Ref 'AcmCertificateArn'
+          MinimumProtocolVersion: TLSv1.2_2025
           SslSupportMethod: sni-only
   WebsiteCloudFrontPolicies:
     Type: AWS::CloudFront::ResponseHeadersPolicy
