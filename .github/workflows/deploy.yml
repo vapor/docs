@@ -25,7 +25,7 @@ jobs:
           role-to-assume: ${{ vars.OIDC_ROLE_ARN }}
           aws-region: ${{ vars.OIDC_ROLE_REGION }}
       - name: Deploy CloudFormation stack
-        uses: aws-actions/aws-cloudformation-github-deploy@81e3b03d2266bcb76c4bcc37a7d71d9cb67838bb # v2.2.0
+        uses: aws-actions/aws-cloudformation-github-deploy@a823148f037b17e29963401f91e0fe7291324c87 # v2.3.0
         with:
           name: vapor-docs-stack
           template: stack.yml
