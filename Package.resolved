@@ -1,5 +1,5 @@
 {
-  "originHash" : "74d08934b9fc608c6dbe4ed783c7ddede023d5dade976d8793a548acf0663a02",
+  "originHash" : "8b5568cf1e89213d9981ad34b8292fbcafc2e11aac4a7d3a2aad577ebfcefdee",
   "pins" : [
     {
       "identity" : "design",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/brokenhandsio/kiln.git",
       "state" : {
-        "revision" : "c64e4baaaf3d9b308771dca1a60bf751264140ed",
-        "version" : "1.11.0"
+        "revision" : "76bbd298e311998e989d55f5095ef0cfed1009e7",
+        "version" : "1.12.0"
       }
     },
     {
@@ -87,8 +87,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swiftlang/swift-subprocess.git",
       "state" : {
-        "revision" : "13d087685b95d64d6aac9b94500d347bbe84c39b",
-        "version" : "0.4.0"
+        "revision" : "dda3085728cb1601941269d1a0c152718ea98715",
+        "version" : "1.0.3"
       }
     },
     {
