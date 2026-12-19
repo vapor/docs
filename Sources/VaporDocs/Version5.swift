@@ -22,6 +22,9 @@ let v5_0 = DocVersion(
         Page("Overview", "leaf/overview.md")
         Page("Custom Tags", "leaf/custom-tags.md")
     }
+    Section("Valkey") {
+        Page("Valkey", "valkey/valkey.md")
+    }
     Section("Contributing") {
         Page("Contributing Guide", "contributing/contributing-guide.md")
     }
