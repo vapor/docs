@@ -1,7 +1,6 @@
 # Valkey
 
-[Valkey](https://valkey.io) is a fork of Redis v7.2.4 with additional features and improvements.
-It is backed by the Linux Foundation, ensuring it will remain open source forever.
+[Valkey](https://valkey.io) is a fork of Redis v7.2.4 with additional features and improvements, backed by the Linux Foundation.
 
 [`VaporValkey`](https://github.com/vapor/valkey) is an integration between Vapor and [**valkey-swift**](https://github.com/valkey-io/valkey-swift), which is the underlying driver that communicates with both Valkey and Redis (up to v7.2.4).
 It allows you to use a Valkey or Redis database as a cache and session store within a Vapor application.
@@ -35,7 +34,7 @@ targets: [
 
 [`ValkeyClient`](https://swiftpackageindex.com/valkey-io/valkey-swift/documentation/valkey/valkeyclient) and [`ValkeyClusterClient`](https://swiftpackageindex.com/valkey-io/valkey-swift/documentation/valkey/valkeyclusterclient) use a connection pool, and there are several options to configure individual connections as well as the pools themselves.
 
-The bare minimum required for configuring a Valkey client is to provide a URL to connect to.
+The bare minimum required for configuring a Valkey client is to provide a hostname to connect to.
 You can then add it to your Vapor application as a cache and/or session store.
 
 ```swift
