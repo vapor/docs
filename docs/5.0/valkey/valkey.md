@@ -1,7 +1,6 @@
 # Valkey
 
-[Valkey](https://valkey.io) is a fork of Redis v7.2.4 with additional features and improvements.
-It is backed by the Linux Foundation, ensuring it will remain open source forever.
+[Valkey](https://valkey.io) is a fork of Redis v7.2.4 with additional features and improvements, backed by the Linux Foundation.
 
 [`VaporValkey`](https://github.com/vapor/valkey) is an integration between Vapor and [**valkey-swift**](https://github.com/valkey-io/valkey-swift), which is the underlying driver that communicates with both Valkey and Redis (up to v7.2.4).
 It allows you to use a Valkey or Redis database as a cache and session store within a Vapor application.
