@@ -34,7 +34,7 @@ targets: [
 
 [`ValkeyClient`](https://swiftpackageindex.com/valkey-io/valkey-swift/documentation/valkey/valkeyclient) and [`ValkeyClusterClient`](https://swiftpackageindex.com/valkey-io/valkey-swift/documentation/valkey/valkeyclusterclient) use a connection pool, and there are several options to configure individual connections as well as the pools themselves.
 
-The bare minimum required for configuring a Valkey client is to provide a URL to connect to.
+The bare minimum required for configuring a Valkey client is to provide a hostname to connect to.
 You can then add it to your Vapor application as a cache and/or session store.
 
 ```swift
