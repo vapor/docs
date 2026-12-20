@@ -76,6 +76,7 @@ Any client conforming to `ValkeyClientProtocol` can issue [Valkey commands](http
 ```swift
 import Valkey
 import Vapor
+import VaporMacros
 
 @Controller
 struct ExampleController {
@@ -111,14 +112,14 @@ When the closure exits, the Valkey client sends the corresponding `UNSUBSCRIBE` 
 ```swift
 import Valkey
 
-try await valkeyClient.publish(channel: "channel", message: "Hello, World!")
-
 try await valkeyClient.subscribe(to: ["channel"]) { subscription in
     for try await item in subscription {
         print(item.channel)
         print(String(item.message))
     }
 }
+
+try await valkeyClient.publish(channel: "channel", message: "Hello, World!")
 ```
 
 See the **valkey-swift** documentation on [pub/sub](https://swiftpackageindex.com/valkey-io/valkey-swift/documentation/valkey/pubsub) to learn more about subscription features and usage patterns.
@@ -130,6 +131,7 @@ Valkey and Redis can act as storage providers for caching session data such as u
 Here's a quick example:
 
 ```swift
+import HTTPTypes
 import Valkey
 import Vapor
 import VaporValkey
@@ -179,6 +181,8 @@ import VaporValkey
 let valkeyClient = ValkeyClient(.hostname("localhost"))
 let app = try Application(services: .init(cache: .valkey(valkeyClient)))
 app.addService(valkeyClient)
+
+// Start the application to also start the client
 
 try await app.cache.set("key", to: "value", expiresIn: nil)
 print(try await app.cache.get("key", as: String.self))
