@@ -216,7 +216,7 @@ Ogni funzione che inizia con `test` verrà eseguita automaticamente quando la tu
 ### Application Testabile
 
 Inizializza un'istanza di `Application` usando l'ambiente `.testing`. Devi chiamare `app.shutdown()` prima che questa applicazione venga deinizializzata.  
-Lo shutdown è necessario per rilasciare le risorse reclamate dall'app, in particolare i thread richiesti all'avvio. Se non chiami `shutdown()` sull'app dopo ogni test, potresti vedere la tua suite di test crashare con un errore di precondizione quando vengono allocati thread per una nuova istanza di `Application`.
+Lo shutdown è necessario per rilasciare le risorse reclamate dall'app, in particolare i thread richiesti all'avvio.
 
 ```swift
 let app = Application(.testing)
