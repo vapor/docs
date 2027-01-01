@@ -216,7 +216,7 @@ Chaque fonction commençant par `test` s'exécutera automatiquement lorsque votr
 
 Initialisez une instance de l'objet `Application` qui utilise l'environnement `.testing`. Vous devez appeler `app.shutdown()` avant que cette instance ne se dé-initialise.  
 
-L'appel à shutdown est nécessaire pour aider à libérer les ressources attribuées à l'application. Il est particulièrement important de libérer les processus réservés lors du démarrage. Si vous n'appelez pas `shutdown()` sur l'application après chaque test unitaire, vous pourriez constater des crashs dans vos suites de tests indiquant "precondition failure" au moment d'allouer des processus à une nouvelle instance d'objet `Application`.
+L'appel à shutdown est nécessaire pour aider à libérer les ressources attribuées à l'application. Il est particulièrement important de libérer les processus réservés lors du démarrage.
 
 ```swift
 let app = Application(.testing)
